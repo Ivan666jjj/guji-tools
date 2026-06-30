@@ -160,6 +160,8 @@ python3 text-stats/text_stats.py 提取的文字.txt
 
 MIT © 2026 严小焕 · 中国人民大学文学院强基古文字方向
 
+如有问题或建议，欢迎联系：**1416578309@qq.com**
+
 ---
 
 *有问题可以来 GitHub 提 Issue，我会看到。*
