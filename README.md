@@ -158,7 +158,7 @@ python3 text-stats/text_stats.py 提取的文字.txt
 
 ## 📄 许可证
 
-MIT © 2026 严小焕
+MIT © 2026 严小焕 · 中国人民大学文学院强基古文字方向
 
 ---
 

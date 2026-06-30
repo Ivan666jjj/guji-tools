@@ -10,6 +10,12 @@ import os
 import argparse
 from pathlib import Path
 
+# 添加 scan-pdf 目录到导入路径
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_DIR = SCRIPT_DIR.parent
+sys.path.insert(0, str(PROJECT_DIR / 'scan-pdf'))
+
+
 def main():
     parser = argparse.ArgumentParser(description="📚 批量 OCR 处理器")
     parser.add_argument("input_dir", help="输入文件夹路径（包含 PDF/图片）")
@@ -27,15 +33,11 @@ def main():
         print(f"❌ 输入路径不存在或不是文件夹: {args.input_dir}", file=sys.stderr)
         sys.exit(1)
     
-    # Collect files
+    # 收集所有匹配扩展名的文件
     exts = [e.strip().lower() for e in args.ext.split(",")]
     files = []
     for ext in exts:
         files.extend(input_path.rglob(f"*{ext}"))
-    
-    # Handle *.jpg extension pattern
-    if "*.png" not in str([f for f in files]):
-        pass
     
     files = sorted(set(files))
     
