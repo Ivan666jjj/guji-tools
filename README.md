@@ -107,4 +107,4 @@ python text-stats/text_stats.py 文本.txt -v
 
 ## 📄 许可证
 
-MIT © 2026 Ivan666jjj
+MIT © 2026 严小焕
