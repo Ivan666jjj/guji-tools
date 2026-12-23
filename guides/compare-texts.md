@@ -15,6 +15,9 @@
 # 使用系统 diff 命令（macOS / Linux）
 diff 版本A.txt 版本B.txt
 
+# 更易读的逐词对比
+git diff --no-index --word-diff 版本A.txt 版本B.txt
+
 # 使用 git diff（需要安装 git）
 git diff --no-index 版本A.txt 版本B.txt
 ```
